@@ -1,92 +1,33 @@
-version=1.3.0-26.11.29
-announcement=- 修复 预览-编辑骨骼界面中在非全屏状态下部分按钮无法正常点击的问题
-- 修复 预览-spine版本不符合4.1.x时无法预览的问题(添加4.0.x版本支持)
-- 修复 皮肤交换＆重新打包-standing类型的成品文件会损坏的问题
-- 修复 预览Mod时的CAB相关的报错问题
-- 修复 无游戏更新时报错本地游戏版本和服务器版本不同的问题
-- 修复 预览-编辑骨骼-图层/图集界面选中某项内容后角色立绘没反应的问题
-- 修复 预览-编辑骨骼逻辑中，将部分角色的插槽图片修改导出后无法正常游戏的问题
-- 修复 预览-编辑骨骼逻辑中，将使用相同图片的不同插槽下的图片修改后会导致其他使用该图片的插槽也会被修改的问题
-- 修复 管理器设置-添加角色编号＆皮肤编号栏的开关在取消后不回弹状态的问题
-- 新增 资源提取功能适配FD目录
-- 新增 重新打包-正常重新打包功能添加详细工作日志
-- 新增 Mod诊断＆修复功能，该功能可以完全取代重新打包功能
-- 新增 NMM新莫奈主题样式-添加液态玻璃卡片、动态透彩材质效果
-- 新增 更新新版本后旧版本快速迁移的功能(使用该版本时下次更新后生效)
-- 新增 当同类型配套Mod超过3个时，Mod列表会整合成一条可展开的折叠卡
-- 优化 重制了部分界面的UI，使其更美观
-- 优化 重新打包-正常重新打包功能的工作逻辑，添加严格判断文件状态
-**以下为后续追加更新项目**
-- 调整 由于当前语音字幕实现方式过于简陋导致各种问题，故删除原语音字幕功能
-- 新增 悬停预览图标时显示Mod静态预览图(可在设置界面开启)
-- 新增 Mod图表-角色详情界面新增卡片视图，可在该视图内预览Mod的静态预览图(自动生成)
-- 新增 简易的编辑骨骼-图层教程，内含简单的文字教程
-- 新增 Mod列表/图表界面中的类型排序功能，可选择多种排序方式
-- 新增 管理器设置中新增Mod图表角色详细的默认视图切换
-- 新增 全新语音字幕功能-Mod方法，现可按之前配对生成语音字幕Mod然后应用(可自定义)
-- 新增 物品统计功能，开启后无需启动NMM即可在每次游戏途中检测部分物品数量并交由NMM统计(测试)
-- 优化 多选和筛选功能，添加这些功能的操作上限
-- 优化 Mod图表-角色详情界面中的部分操作方法
-- 优化 Mod图表界面的部分UI和界面流畅度，优化Mod数量多时的卡顿现象
-- 优化 其他功能逻辑，太多了记不清了
-announcement_tw=- 修正「預覽－編輯骨骼」介面在非全螢幕模式下，部分按鈕無法正常點擊的問題。
-- 修正使用 Spine 4.1.x 以外版本的 Mod 無法正常預覽的問題，並新增對 Spine 4.0.x 版本的支援。
-- 修正皮膚交換及重新打包後，`standing` 類型的輸出檔案可能損壞的問題。
-- 修正預覽 Mod 時發生的 CAB 相關錯誤。
-- 修正遊戲未推出更新時，NMM 卻錯誤提示本機遊戲版本與伺服器版本不一致的問題。
-- 修正「預覽－編輯骨骼－圖層／圖集」介面中，選取項目後角色立繪沒有對應反應的問題。
-- 修正「預覽－編輯骨骼」功能中，修改並匯出部分角色的插槽圖片後，導致角色在遊戲中無法正常運作的問題。
-- 修正「預覽－編輯骨骼」功能中，當不同插槽共用相同圖片時，修改其中一個插槽的圖片會連帶影響其他插槽的問題。
-- 修正「管理器設定－顯示角色編號及造型編號」開關在取消操作後，未能恢復原本狀態的問題。
-- 新增「資源提取」功能對 `FD` 目錄的支援。
-- 新增「重新打包－一般重新打包」功能的詳細執行紀錄。
-- 新增 **「Mod 診斷與修復」** 功能，此功能可完整取代現有的重新打包功能。
-- 新增 **「NMM 莫奈主題」**，加入液態玻璃卡片設計及動態半透明色彩材質效果。
-- 新增「快速遷移」功能，讓使用者在更新 NMM 後，可以更方便地將舊版本資料遷移至新版本。（使用此版本後，將於下一次更新時生效。）
-- 新增 Mod 清單的可展開摺疊卡片功能。當同一類型的配套 Mod 超過 3 個時，系統會自動將其整合為一張可展開的卡片。
-- 重新設計部分介面的 UI，改善整體視覺效果，讓介面更加美觀。
-- 優化「重新打包－一般重新打包」的處理流程，加入更嚴格的檔案狀態檢查機制。
-**以下為後續追加的更新項目**
-- 由於原有語音與字幕功能的實作方式過於簡易，衍生出多項問題，因此移除原有的語音與字幕功能。
-- 新增將滑鼠游標移至預覽圖示時，顯示 Mod 靜態預覽圖的功能。（可於設定介面啟用。）
-- 新增「Mod 圖表－角色詳細資訊」介面的**卡片檢視模式**，可直接在此檢視模式中瀏覽 Mod 的靜態預覽圖（由系統自動產生）。
-- 新增簡易的「編輯骨骼－圖層」操作教學，內含基本的文字操作指引。
-- 新增 Mod 清單／圖表介面的類型排序功能，提供多種排序方式供使用者選擇。
-- 新增管理器設定中的預設檢視模式選項，可調整 Mod 圖表角色詳細資訊介面的預設顯示方式。
-- 新增全新的 **「語音與字幕」功能－Mod 方式**，現在可依照先前的配對結果產生語音與字幕 Mod，並直接套用至遊戲，同時支援自訂內容。
-- 新增**「道具統計」功能**，啟用後即使未開啟 NMM，也能在每次遊戲過程中偵測部分道具的數量，並交由 NMM 進行紀錄與統計。（測試功能）
-- 優化多選及篩選功能，並加入相關操作的數量上限。
-- 優化「Mod 圖表－角色詳細資訊」介面中的部分操作方式。
-- 優化 Mod 圖表介面的部分 UI 及整體操作流暢度，改善 Mod 數量過多時出現的卡頓現象。
-- 優化其他多項功能及底層邏輯，更新的內容實在太多，連我自己都快記不清楚了！
-announcement_en=- Fixed an issue where certain buttons in the Preview - Edit Skeleton interface could not be clicked properly when the window was not in fullscreen mode.
-- Fixed an issue where Mods using Spine versions other than 4.1.x could not be previewed. Added support for Spine 4.0.x.
-- Fixed an issue where `standing` type output files could become corrupted after Skin Swap or Repacking.
-- Fixed CAB-related errors that occurred when previewing Mods.
-- Fixed an issue where NMM incorrectly reported a mismatch between the local game version and the server version when no game update was available.
-- Fixed an issue where character artwork did not respond when selecting items in the Preview - Edit Skeleton - Layers/Atlas interface.
-- Fixed an issue where modifying and exporting slot images for certain characters in Preview - Edit Skeleton could cause them to malfunction in the game.
-- Fixed an issue where modifying an image in one slot could unintentionally affect other slots that shared the same image in Preview - Edit Skeleton.
-- Fixed an issue where the Show Character IDs & Skin IDs toggle in Manager Settings did not revert to its previous state when the operation was canceled.
-- Added support for the `FD` directory in the Resource Extraction feature.
-- Added detailed operation logs to the Repacking - Normal Repacking feature.
-- Added a new **Mod Diagnosis & Repair** feature, which can completely replace the existing Repacking feature.
-- Added a new **NMM Monet Theme**, featuring Liquid Glass cards and dynamic translucent color material effects.
-- Added a Quick Migration feature to simplify transferring data from older NMM versions after updating. (This feature will take effect starting with the next update after using this version.)
-- Added collapsible cards to the Mod List. When more than three related Mods of the same type are detected, they will be grouped into a single expandable card.
-- Redesigned the UI of several interfaces to improve their overall appearance.
-- Improved the processing logic of Repacking - Normal Repacking, adding stricter file state validation.
-**Additional Changes Added Later**
-- Removed the original Voice & Subtitle feature due to various issues caused by its overly simplistic implementation.
-- Added static Mod previews when hovering over the Preview icon. (Can be enabled in Settings.)
-- Added a new **Card View** to the Mod Chart - Character Details interface, allowing users to view automatically generated static previews of Mods directly within the interface.
-- Added a basic tutorial for Edit Skeleton - Layers, featuring simple text-based instructions.
-- Added type-based sorting to the Mod List/Chart, with multiple sorting options available.
-- Added an option in Manager Settings to change the default view of the Mod Chart - Character Details interface.
-- Added a completely redesigned **Voice & Subtitle** feature using a Mod-based approach. Users can now generate and apply Voice & Subtitle Mods based on previous pairings, with customization support.
-- Added a new **Item Tracking** feature. Once enabled, selected item quantities will be tracked during gameplay and recorded by NMM, even when NMM itself is not running. (Experimental)
-- Improved the multi-selection and filtering features by introducing operation limits.
-- Improved several interaction methods in the Mod Chart - Character Details interface.
-- Improved various UI elements and overall responsiveness of the Mod Chart, reducing stuttering when managing a large number of Mods.
-- Improved various other features and underlying logic. There were so many changes that I can barely remember them all!
+version=1.3.1-26.12.05
+announcement=- 修复「Mod 诊断与修复」界面中，类型卡片内点击「选择 Mod」无响应的问题。
+- 修复字幕 Mod 应用后，在游戏大厅界面中无法正常生效的问题。
+- 修复部分弹窗内容异常换行，导致仅能显示中间部分内容的问题。
+- 新增 Mod 诊断与修复的异常检测及修复方案，针对游戏更新后可能出现的问题提供额外的检测与修复机制。
+- 新增按角色编号、皮肤编号及 Mod 类型进行排序的功能（格式：`cXXX_YY_TYPE`）。
+- 新增按 Mod 最后修改时间进行排序的功能。
+- 优化维护公告的时间显示方式，现在会根据电脑本地时区及 Windows 系统设置的 12／24 小时制进行显示。
+- 优化 Mod 列表的分组显示效果。
+- 优化带有 **NEW** 标识的新加入 Mod 的显示顺序，现在会优先置顶显示在列表中；当 NEW 标识消失后，将恢复正常排序。
+- 优化 Mod 诊断与修复、重新打包的处理能力，扩大对特殊 Mod 文件结构的检测与打包支持范围。
+- 优化语音与字幕功能的缓存清理机制，现在会自动清理旧版本遗留的缓存数据。
+announcement_tw=- 修正「Mod 診斷與修復」介面中的類型卡片，點擊「選擇 Mod」沒有反應的問題。
+- 修正字幕 Mod 套用後，在大廳介面中沒有生效的問題。
+- 新增「Mod 診斷與修復」的異常檢測及修復方式，針對遊戲更新後可能出現的問題提供額外的檢查與修復機制。
+- 新增依照角色編號、造型編號及類型排序的功能（格式：`cXXX_YY_TYPE`）。
+- 新增依照 Mod 最後修改時間排序的功能。
+- 優化維護公告的時間顯示方式，現在會依照電腦的本地時區及 Windows 設定的 12／24 小時制顯示。
+- 優化 Mod 清單的分組顯示效果。
+- 優化帶有 **NEW** 標記的新加入 Mod 的顯示順序，現在會優先置頂顯示於清單中；當 NEW 標記消失後，便會恢復正常排序。
+- 強化「Mod 診斷與修復」及「重新打包」的處理能力，擴大對特殊 Mod 檔案結構的支援範圍。
+- 優化語音與字幕功能的快取清理機制，現在會自動清除舊版本留下的快取資料。
+announcement_en=- Fixed an issue where clicking **Select Mod** in the type cards within the Mod Diagnosis & Repair interface did not respond.
+- Fixed an issue where Subtitle Mods had no effect in the Lobby after being applied.
+- Added additional issue detection checks and repair methods to Mod Diagnosis & Repair, specifically targeting issues that may occur after game updates.
+- Added sorting by character ID, skin ID, and Mod type (`cXXX_YY_TYPE`).
+- Added sorting by Mod modification time.
+- Improved maintenance announcements to display times according to the computer's local time zone and Windows' 12/24-hour clock setting.
+- Improved the grouping and display of Mods in the Mod List.
+- Improved the sorting behavior of newly added Mods marked with **NEW**. They will now be pinned to the top of the list, and return to their normal sorting position once the NEW indicator disappears.
+- Enhanced the processing capabilities of Mod Diagnosis & Repair and Repacking, expanding support for Mods with special file structures.
+- Improved the Voice & Subtitle cache cleanup logic. Caches from older versions are now automatically removed.
 limit=0
