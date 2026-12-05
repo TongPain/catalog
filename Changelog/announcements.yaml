@@ -1,5 +1,5 @@
 # NIKKE Mod Manager · 公告中心 / Announcement Center
-# GitHub 发布路径：Changelog/announcements.yaml（UTF-8）。
+# 发布路径：Changelog/announcements.yaml（UTF-8）。
 # 每个公告／历史版本 ID 保持稳定；新增版本使用新 ID 并置于 items 顶部。
 # locales 独立：仅在某一语言可见的条目只写入该语言，无需使用空白翻译占位。
 # 项目类型：feature 新增 / fix 修复 / improvement 优化 / change 调整 / note 提示。
@@ -13,14 +13,113 @@ notices:
     locales:
       zh_CN:
         title: 更新历史
-        summary: 查看 NMM 1.3.0 与 1.2.8 的重要改动、修复和后续追加内容。
+        summary: 查看 NMM 1.3.1、1.3.0 和 1.2.8 的主要改动、修复及追加更新。
       zh_TW:
         title: 更新歷史
-        summary: 查看 NMM 1.3.0 與 1.2.8 的重要變更、修正與後續追加內容。
+        summary: 查看 NMM 1.3.1、1.3.0 和 1.2.8 的主要變更、修正及追加更新。
       en:
         title: Release history
-        summary: Highlights, fixes, and additional updates for NMM 1.3.0 and 1.2.8.
+        summary: Highlights, fixes, and additional updates for NMM 1.3.1, 1.3.0, and 1.2.8.
     items:
+      - id: nmm-release-1-3-1
+        version: "1.3.1"
+        locales:
+          zh_CN:
+            title: 1.3.1 版本更新
+            summary: 修复大厅字幕和部分弹窗的显示问题，新增两种 Mod 排序方式，并改进 Mod 诊断、修复和重新打包。
+            sections:
+              - title: 问题修复
+                items:
+                  - type: fix
+                    text: 修复在「Mod 诊断与修复」中点击类型卡片上的「选择 Mod」没有反应的问题。
+                  - type: fix
+                    text: 修复应用字幕 Mod 后，点击大厅角色立绘触发的对话仍显示原版字幕的问题。
+                  - type: fix
+                    text: 修复部分弹窗正文只在中间显示、上下留有大片空白的问题。
+              - title: 新增功能
+                items:
+                  - type: feature
+                    text: 新增游戏更新后的 Mod 兼容性检查与对应修复方式，可处理旧版 Standing Mod 的立绘包加载信息过期等问题。
+                  - type: feature
+                    text: 新增按角色编号、皮肤编号和 Mod 类型依序排序的方式（cXXX_YY_TYPE）。
+                  - type: feature
+                    text: 新增按 Mod 文件的最后修改时间排序，方便查找最近更新的 Mod。
+              - title: 体验优化
+                items:
+                  - type: improvement
+                    text: 维护公告会使用电脑的本地时区，并按照 Windows 设置的 12 或 24 小时制显示时间。
+                  - type: improvement
+                    text: 优化 Mod 列表的分组显示，让分组与组内条目更容易区分。
+                  - type: improvement
+                    text: 带有 NEW 标识的 Mod 会优先显示在列表顶部，标识消失后恢复按当前排序规则排列。
+                  - type: improvement
+                    text: 改进 Mod 诊断、修复和重新打包流程，支持重新打包更多采用特殊资源结构的 Mod。
+                  - type: improvement
+                    text: 同步新版语音和字幕资源后，会自动清理不再使用的旧版本缓存。
+          zh_TW:
+            title: 1.3.1 版本更新
+            summary: 修正大廳字幕和部分對話框的顯示問題，新增兩種 Mod 排序方式，並改善 Mod 診斷、修復和重新打包。
+            sections:
+              - title: 問題修正
+                items:
+                  - type: fix
+                    text: 修正在「Mod 診斷與修復」中點選類型卡片上的「選取 Mod」沒有反應的問題。
+                  - type: fix
+                    text: 修正套用字幕 Mod 後，點選大廳角色立繪觸發的對話仍顯示原版字幕的問題。
+                  - type: fix
+                    text: 修正部分對話框內文只顯示在中間、上下留有大片空白的問題。
+              - title: 新增功能
+                items:
+                  - type: feature
+                    text: 新增遊戲更新後的 Mod 相容性檢查與對應修復方式，可處理舊版 Standing Mod 的立繪資源包載入資訊過時等問題。
+                  - type: feature
+                    text: 新增依角色編號、造型編號和 Mod 類型依序排序的方式（cXXX_YY_TYPE）。
+                  - type: feature
+                    text: 新增依 Mod 檔案的最後修改時間排序，更容易找到最近更新的 Mod。
+              - title: 使用體驗改善
+                items:
+                  - type: improvement
+                    text: 維護公告會使用電腦的本機時區，並依照 Windows 設定的 12 或 24 小時制顯示時間。
+                  - type: improvement
+                    text: 改善 Mod 清單的群組顯示方式，讓群組與組內項目更容易區分。
+                  - type: improvement
+                    text: 帶有 NEW 標記的 Mod 會優先顯示在清單頂端，標記消失後恢復依目前的排序規則排列。
+                  - type: improvement
+                    text: 改善 Mod 診斷、修復和重新打包流程，支援重新打包更多採用特殊資源結構的 Mod。
+                  - type: improvement
+                    text: 同步新版語音和字幕資源後，會自動清理不再使用的舊版快取。
+          en:
+            title: Version 1.3.1
+            summary: Fixes lobby subtitles and dialog layouts, adds two Mod sorting options, and improves Mod Diagnostics & Repair and repacking.
+            sections:
+              - title: Fixes
+                items:
+                  - type: fix
+                    text: Fixed an issue that made the Choose Mods button on category cards unresponsive in Mod Diagnostics & Repair.
+                  - type: fix
+                    text: Fixed an issue where clicking a character’s portrait in the lobby still showed the original dialogue subtitles after a subtitle Mod was applied.
+                  - type: fix
+                    text: Fixed a layout issue that left large blank areas above and below the text in some dialogs.
+              - title: New features
+                items:
+                  - type: feature
+                    text: Added checks and repairs for Mod compatibility issues after game updates, including outdated loading data in older Standing Mods.
+                  - type: feature
+                    text: Added sorting by character ID, then skin ID, then Mod type (cXXX_YY_TYPE).
+                  - type: feature
+                    text: Added sorting by file modification time to make recently updated Mods easier to find.
+              - title: Improvements
+                items:
+                  - type: improvement
+                    text: Maintenance notices now show times in your computer’s local time zone and follow the Windows 12- or 24-hour clock setting.
+                  - type: improvement
+                    text: Improved the Mod List layout so groups and their individual entries are easier to distinguish.
+                  - type: improvement
+                    text: Mods marked NEW appear at the top of the list and follow the selected sort order once the badge disappears.
+                  - type: improvement
+                    text: Improved Mod diagnostics, repair, and repacking. More Mods with uncommon resource layouts can now be repacked.
+                  - type: improvement
+                    text: NMM now automatically clears unused older caches after syncing updated voice and subtitle resources.
       - id: nmm-release-1-3-0
         version: 1.3.0
         locales:
