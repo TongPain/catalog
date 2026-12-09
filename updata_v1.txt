@@ -1,33 +1,17 @@
-version=1.3.1-26.12.05
-announcement=- 修复「Mod 诊断与修复」界面中，类型卡片内点击「选择 Mod」无响应的问题。
-- 修复字幕 Mod 应用后，在游戏大厅界面中无法正常生效的问题。
-- 修复部分弹窗内容异常换行，导致仅能显示中间部分内容的问题。
-- 新增 Mod 诊断与修复的异常检测及修复方案，针对游戏更新后可能出现的问题提供额外的检测与修复机制。
-- 新增按角色编号、皮肤编号及 Mod 类型进行排序的功能（格式：`cXXX_YY_TYPE`）。
-- 新增按 Mod 最后修改时间进行排序的功能。
-- 优化维护公告的时间显示方式，现在会根据电脑本地时区及 Windows 系统设置的 12／24 小时制进行显示。
-- 优化 Mod 列表的分组显示效果。
-- 优化带有 **NEW** 标识的新加入 Mod 的显示顺序，现在会优先置顶显示在列表中；当 NEW 标识消失后，将恢复正常排序。
-- 优化 Mod 诊断与修复、重新打包的处理能力，扩大对特殊 Mod 文件结构的检测与打包支持范围。
-- 优化语音与字幕功能的缓存清理机制，现在会自动清理旧版本遗留的缓存数据。
-announcement_tw=- 修正「Mod 診斷與修復」介面中的類型卡片，點擊「選擇 Mod」沒有反應的問題。
-- 修正字幕 Mod 套用後，在大廳介面中沒有生效的問題。
-- 新增「Mod 診斷與修復」的異常檢測及修復方式，針對遊戲更新後可能出現的問題提供額外的檢查與修復機制。
-- 新增依照角色編號、造型編號及類型排序的功能（格式：`cXXX_YY_TYPE`）。
-- 新增依照 Mod 最後修改時間排序的功能。
-- 優化維護公告的時間顯示方式，現在會依照電腦的本地時區及 Windows 設定的 12／24 小時制顯示。
-- 優化 Mod 清單的分組顯示效果。
-- 優化帶有 **NEW** 標記的新加入 Mod 的顯示順序，現在會優先置頂顯示於清單中；當 NEW 標記消失後，便會恢復正常排序。
-- 強化「Mod 診斷與修復」及「重新打包」的處理能力，擴大對特殊 Mod 檔案結構的支援範圍。
-- 優化語音與字幕功能的快取清理機制，現在會自動清除舊版本留下的快取資料。
-announcement_en=- Fixed an issue where clicking **Select Mod** in the type cards within the Mod Diagnosis & Repair interface did not respond.
-- Fixed an issue where Subtitle Mods had no effect in the Lobby after being applied.
-- Added additional issue detection checks and repair methods to Mod Diagnosis & Repair, specifically targeting issues that may occur after game updates.
-- Added sorting by character ID, skin ID, and Mod type (`cXXX_YY_TYPE`).
-- Added sorting by Mod modification time.
-- Improved maintenance announcements to display times according to the computer's local time zone and Windows' 12/24-hour clock setting.
-- Improved the grouping and display of Mods in the Mod List.
-- Improved the sorting behavior of newly added Mods marked with **NEW**. They will now be pinned to the top of the list, and return to their normal sorting position once the NEW indicator disappears.
-- Enhanced the processing capabilities of Mod Diagnosis & Repair and Repacking, expanding support for Mods with special file structures.
-- Improved the Voice & Subtitle cache cleanup logic. Caches from older versions are now automatically removed.
-limit=1
+version=1.3.2-26.12.09
+announcement=- 修复「物品统计」界面中，「异常拦截」栏目无法正常收集数据的问题。
+- 修复更新 NMM 后，无法删除「语音字幕」Mod 列表中 Mod 的问题。
+- 优化跨版本数据迁移功能，现在会同时迁移语音字幕 Mod 文件。
+- 优化游戏更新后的语音字幕 Mod 兼容性检测流程。系统会优先检查现有 Mod 是否仍可继续使用，确认无法复用后，才会提示用户重新生成。
+- 调整「重新打包」和「Mod 诊断与修复」中的文件完整性检测机制，放宽过于严格的判定条件，扩大功能适用范围，使其能够兼容更多不同结构的 Mod 文件。
+announcement_tw=- 修正「物品統計」介面中的「異常攔截」欄位未能正常收集資料的問題。
+- 修正更新 NMM 後，無法刪除「語音與字幕」Mod 清單中 Mod 的問題。
+- 優化跨版本資料遷移功能，現在會一併遷移語音與字幕 Mod 檔案。
+- 優化遊戲更新後的語音與字幕 Mod 相容性檢查流程。系統會先檢查現有 Mod 是否仍可繼續使用，確認無法沿用後，才會提示使用者重新產生 Mod。
+- 調整「重新打包」及「Mod 診斷與修復」中的檔案完整性檢查機制，放寬過於嚴格的判定條件，讓這些功能能夠支援更多不同結構的 Mod 檔案。
+announcement_en=- Fixed an issue where the **Anomaly Interception** section in the Item Tracking interface was not collecting data.
+- Fixed an issue where Voice & Subtitle Mods could not be deleted from the Mod List after updating NMM.
+- Improved cross-version data migration. Voice & Subtitle Mod files will now also be included in the migration.
+- Improved the compatibility checking process for Voice & Subtitle Mods after game updates. NMM will first check whether existing Mods can still be reused and will only prompt users to regenerate them if they are confirmed to be incompatible.
+- Relaxed the overly strict file integrity checks in Repacking and Mod Diagnosis & Repair, allowing these features to handle a wider range of Mod files.
+limit=0
