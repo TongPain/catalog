@@ -13,14 +13,77 @@ notices:
     locales:
       zh_CN:
         title: 更新历史
-        summary: 查看 NMM 1.3.1、1.3.0 和 1.2.8 的主要改动、修复及追加更新。
+        summary: 查看 NMM 1.3.2、1.3.1、1.3.0 和 1.2.8 的主要改动、修复及追加更新。
       zh_TW:
         title: 更新歷史
-        summary: 查看 NMM 1.3.1、1.3.0 和 1.2.8 的主要變更、修正及追加更新。
+        summary: 查看 NMM 1.3.2、1.3.1、1.3.0 和 1.2.8 的主要變更、修正及追加更新。
       en:
         title: Release history
-        summary: Highlights, fixes, and additional updates for NMM 1.3.1, 1.3.0, and 1.2.8.
+        summary: Highlights, fixes, and additional updates for NMM 1.3.2, 1.3.1, 1.3.0, and 1.2.8.
     items:
+      - id: nmm-release-1-3-2
+        version: "1.3.2"
+        locales:
+          zh_CN:
+            title: 1.3.2 版本更新
+            summary: 修复异常拦截掉落统计与语音字幕 Mod 删除问题，完善跨版本迁移和兼容性检查，并放宽过于严格的 Mod 校验。
+            sections:
+              - title: 问题修复
+                items:
+                  - type: fix
+                    text: 修复物品统计中「异常拦截」页面未能正常收集掉落数据的问题。
+                  - type: fix
+                    text: 修复部分用户更新 NMM 后，语音字幕 Mod 无法从列表中删除的问题。
+              - title: 体验优化
+                items:
+                  - type: improvement
+                    text: 完善旧版数据迁移，迁移时同步转移语音字幕 Mod 文件及相关数据。
+                  - type: improvement
+                    text: 优化语音字幕 Mod 的跨版本兼容性检查：游戏更新后，先诊断现有 Mod 是否可继续使用，仅在确认无法复用时提示重新生成。
+              - title: 逻辑调整
+                items:
+                  - type: change
+                    text: 移除重新打包及「Mod 诊断与修复」中过于严格的文件完整性与骨架数据判定，保留正常处理流程、基础资源检查和实际预览验证，提升特殊结构及旧版 Mod 的兼容性与实用性。
+          zh_TW:
+            title: 1.3.2 版本更新
+            summary: 修正異常攔截掉落統計與語音字幕 Mod 刪除問題，完善跨版本移轉和相容性檢查，並放寬過於嚴格的 Mod 檢查。
+            sections:
+              - title: 問題修正
+                items:
+                  - type: fix
+                    text: 修正道具統計中「異常攔截」頁面未能正常收集掉落資料的問題。
+                  - type: fix
+                    text: 修正部分使用者更新 NMM 後，語音字幕 Mod 無法從清單中刪除的問題。
+              - title: 使用體驗改善
+                items:
+                  - type: improvement
+                    text: 完善舊版資料移轉，移轉時一併轉移語音字幕 Mod 檔案及相關資料。
+                  - type: improvement
+                    text: 改善語音字幕 Mod 的跨版本相容性檢查：遊戲更新後，先診斷現有 Mod 是否可繼續使用，僅在確認無法沿用時提示重新產生。
+              - title: 邏輯調整
+                items:
+                  - type: change
+                    text: 移除重新打包及「Mod 診斷與修復」中過於嚴格的檔案完整性與骨架資料判定，保留正常處理流程、基本資源檢查和實際預覽驗證，提升特殊結構及舊版 Mod 的相容性與實用性。
+          en:
+            title: Version 1.3.2
+            summary: Fixes Anomaly Interception drop tracking and voice/subtitle Mod deletion, improves migration and compatibility checks, and relaxes overly strict Mod validation.
+            sections:
+              - title: Fixes
+                items:
+                  - type: fix
+                    text: Fixed an issue where the Anomaly Interception page in Item Statistics did not collect drop data correctly.
+                  - type: fix
+                    text: Fixed an issue that prevented some users from deleting voice/subtitle Mods from the list after updating NMM.
+              - title: Improvements
+                items:
+                  - type: improvement
+                    text: Migration from older NMM versions now also transfers voice/subtitle Mod files and related data.
+                  - type: improvement
+                    text: After a game update, NMM first checks whether existing voice/subtitle Mods can still be used and only asks you to regenerate them when they are confirmed to be incompatible.
+              - title: Changes
+                items:
+                  - type: change
+                    text: Removed overly strict file-integrity and skeleton-data checks from repacking and Mod Diagnostics & Repair while retaining normal processing, basic resource checks, and actual preview validation. This improves compatibility with older Mods and uncommon resource layouts.
       - id: nmm-release-1-3-1
         version: "1.3.1"
         locales:
