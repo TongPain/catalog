@@ -14,4 +14,4 @@ announcement_en=- Fixed an issue where the **Anomaly Interception** section in t
 - Improved cross-version data migration. Voice & Subtitle Mod files will now also be included in the migration.
 - Improved the compatibility checking process for Voice & Subtitle Mods after game updates. NMM will first check whether existing Mods can still be reused and will only prompt users to regenerate them if they are confirmed to be incompatible.
 - Relaxed the overly strict file integrity checks in Repacking and Mod Diagnosis & Repair, allowing these features to handle a wider range of Mod files.
-limit=0
+limit=1
