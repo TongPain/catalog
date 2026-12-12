@@ -1,0 +1,18 @@
+version=1.3.3-26.12.12
+minimum_supported_version=1.3.3
+limit=1
+announcement=- 修复「物品统计」界面中，「异常拦截」栏目无法正常收集数据的问题。
+- 修复更新 NMM 后，无法删除「语音字幕」Mod 列表中 Mod 的问题。
+- 优化跨版本数据迁移功能，现在会同时迁移语音字幕 Mod 文件。
+- 优化游戏更新后的语音字幕 Mod 兼容性检测流程。系统会优先检查现有 Mod 是否仍可继续使用，确认无法复用后，才会提示用户重新生成。
+- 调整「重新打包」和「Mod 诊断与修复」中的文件完整性检测机制，放宽过于严格的判定条件，扩大功能适用范围，使其能够兼容更多不同结构的 Mod 文件。
+announcement_tw=- 修正「物品統計」介面中的「異常攔截」欄位未能正常收集資料的問題。
+- 修正更新 NMM 後，無法刪除「語音與字幕」Mod 清單中 Mod 的問題。
+- 優化跨版本資料遷移功能，現在會一併遷移語音與字幕 Mod 檔案。
+- 優化遊戲更新後的語音與字幕 Mod 相容性檢查流程。系統會先檢查現有 Mod 是否仍可繼續使用，確認無法沿用後，才會提示使用者重新產生 Mod。
+- 調整「重新打包」及「Mod 診斷與修復」中的檔案完整性檢查機制，放寬過於嚴格的判定條件，讓這些功能能夠支援更多不同結構的 Mod 檔案。
+announcement_en=- Fixed an issue where the **Anomaly Interception** section in the Item Tracking interface was not collecting data.
+- Fixed an issue where Voice & Subtitle Mods could not be deleted from the Mod List after updating NMM.
+- Improved cross-version data migration. Voice & Subtitle Mod files will now also be included in the migration.
+- Improved the compatibility checking process for Voice & Subtitle Mods after game updates. NMM will first check whether existing Mods can still be reused and will only prompt users to regenerate them if they are confirmed to be incompatible.
+- Relaxed the overly strict file integrity checks in Repacking and Mod Diagnosis & Repair, allowing these features to handle a wider range of Mod files.
